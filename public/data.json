@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "nowcast_quarter": "2026-Q3",
  "nowcast_status": "complete",
  "nowcast_quarter_source": "auto",
@@ -16,24 +16,24 @@
  },
  "version": "Algarve Nowcast v4 Setorial",
  "aggregate": {
-  "gva_meur": 4156.5,
-  "gva_corrected_meur": 4357.7,
-  "gdp_meur": 4489.0,
-  "gdp_corrected_meur": 4706.3,
-  "yoy_pct": 4.3,
+  "gva_meur": 4153.5,
+  "gva_corrected_meur": 4354.5,
+  "gdp_meur": 4485.7,
+  "gdp_corrected_meur": 4702.9,
+  "yoy_pct": 4.2,
   "rmse_meur": 198.8,
-  "lower_90": 4030.6,
-  "upper_90": 4684.7,
+  "lower_90": 4027.5,
+  "upper_90": 4681.5,
   "bias_correction_pct": -4.6,
   "bias_correction_pooled_pct": -8.2
  },
  "sectors": {
   "304": {
-   "point": 2103.9,
-   "point_corrected": 2205.7,
+   "point": 2101.4,
+   "point_corrected": 2203.1,
    "weight_pct": 50.6,
    "prev_year": 2009.3,
-   "yoy_pct": 4.7,
+   "yoy_pct": 4.6,
    "prev_year_q": "2025-Q3",
    "name": "Comercio e Turismo"
   },
@@ -65,11 +65,11 @@
    "name": "Construcao"
   },
   "308": {
-   "point": 407.8,
-   "point_corrected": 427.5,
+   "point": 407.3,
+   "point_corrected": 427.0,
    "weight_pct": 9.8,
    "prev_year": 389.1,
-   "yoy_pct": 4.8,
+   "yoy_pct": 4.7,
    "prev_year_q": "2025-Q3",
    "name": "Consultoria"
   },
@@ -422,7 +422,7 @@
   },
   "2026-Q3": {
    "type": "forecast",
-   "value": 4357.7
+   "value": 4354.5
   }
  },
  "sector_quarterly_gva": {
@@ -983,7 +983,7 @@
    "2025-Q4": 258249.0,
    "2026-Q1": 151340.0,
    "2026-Q2": 546356.0,
-   "2026-Q3": 948848.0
+   "2026-Q3": 947451.0
   },
   "airport": {
    "2017-Q1": 890727.0,
